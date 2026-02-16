@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-2{
+    background-color: whitesmoke;
+    display: flex;
+    gap: 0;
+}
+.home-4{
+    background-color: #fff;
+    width: 100%;
+    padding-right: 130px;
+    padding-left: 50px;
+display: flex;
+gap: 20px;
+
+    padding-top: 15px;
+padding-bottom: 15px;
+
+}
+.i2{
+    margin-left: 800px;
+    height: 30px;
+    padding: 10px;
+}
+.id{
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    color: grey;
+    margin-left: 980px;
+    top: 16px;
+}
+.add{
+    width: 200px;
+    height: 40px;
+    background-color: #FEAF00;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+.COURSE-1{
+    display: flex;
+    gap:900px;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+.COURSE-1>div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.form-2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #fff;
+    width: 400px;
+    border-radius: 20px;
+    height: 400px;
+    align-items: center;
+    padding: 10px;
+    background-color: #FEAF00;
+    position: absolute;
+    margin-left: 400px;
+    margin-top: 50px;
+}
+.course{
+    background-color: #fff;
+    display: flex;
+    gap: 120px;
+    height: 40px;
+    align-items: center;
+    margin-left: 20px;
+    padding-left: 10px;
+    margin-right: 20px;
+  
+
+}
+.category{
+    display: flex;
+      gap: 120px;
+    height: 40px;
+    align-items: center;
+    margin-left: 20px;
+    padding-left: 10px;
+    margin-right: 20px;
+  
+}
+.ic-c{
+    display: flex;
+    gap: 40px;
+}
+.ic:hover{
+    background-color: red;
+    color: #fff;
+    padding: 1px;
+    border-radius: 15px;
+    width: 24px;
+    height: 24px;
+}
+.ic{
+    color: #FEAF00;
+    width: 25px;
+    height: 25px;
+}
+.category>p{
+    width: 100px;
+}
+.c-cont{
+    display: flex;
+    margin-top: 50px;
+    flex-direction: column;
+    gap: 20px;
+}
+.course>p{
+    width: 100px;
+}
+.form-2>input{
+    width: 300px;
+    border: none;
+    border-radius: 12px;
+    height: 40px;
+    padding: 10px;
+}
+.add2{
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    background-color: #03036c;
+}

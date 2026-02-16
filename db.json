@@ -1,0 +1,46 @@
+{
+  "course": [
+    {
+      "id": "ff96",
+      "category": "Provident officia o",
+      "price": "76",
+      "duration": "4",
+      "date": "1986-01-13",
+      "teacher": "Minim aut dolore lib"
+    },
+    {
+      "id": "2da4",
+      "category": "Est atque inventore",
+      "price": "75",
+      "duration": "5",
+      "date": "1998-03-18",
+      "teacher": "Quis impedit numqua"
+    }
+  ],
+  "students": [
+    {
+      "id": "7922",
+      "name": "Voluptate nisi tempo",
+      "email": "ponuduba@mailinator.com",
+      "phone": "+1 (796) 115-8113",
+      "enroll": "56",
+      "date": "1979-01-02"
+    },
+    {
+      "id": "79ed",
+      "name": "Repudiandae sint er",
+      "email": "sawojasi@mailinator.com",
+      "phone": "+1 (385) 649-2115",
+      "enroll": "8",
+      "date": "1981-06-03"
+    },
+    {
+      "id": "1490",
+      "name": "Alisher",
+      "email": "forgithubcom84@gmail.com",
+      "phone": "+998 93 262 54 11",
+      "enroll": "346736563567576576576",
+      "date": "2026-02-18"
+    }
+  ]
+}

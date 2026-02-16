@@ -1,0 +1,85 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.section-login>div{
+width: 475px;
+height: 550px;
+border-radius: 22px;
+box-shadow: 30px 30px 15px #df9901;
+}
+.div-log1>h1>span{
+  color: #FEAF00;
+  background-color: #FEAF00;
+}
+.div-log1>h1{
+    text-align: center;
+}
+.div-log1>p{
+    text-align: center;
+    color: grey;
+}
+.div-log1>h2{
+    text-align: center;
+}
+
+.section-login>div{
+    
+    background-color: white;
+
+}
+.section-login{
+    min-height: 100vh;
+    background-color: #FEAF00;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div-log1{
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+.underline{
+    color: #FEAF00;
+    text-decoration: underline;
+    margin-left: 20px;
+    cursor: pointer;
+}
+.section-login>div{
+    padding: 40px;
+}
+.div-log1>form>input{
+    width: 350px;
+    height: 40px;
+    border-radius: 4px;
+    border: 1px solid grey;
+    padding: 5px;
+    margin-left: 20px;
+    margin-top: 5px;
+}
+.div-log1>form>label{
+    margin-left: 20px;
+  
+}
+.log-btn{
+       width: 350px;
+    height: 40px;
+    border-radius: 4px;
+    border: none;
+    padding: 5px;
+    margin-left: 20px;
+    margin-top: 5px;
+    background-color: #FEAF00;
+    margin-top:40px ;
+    color: white;
+}
+.div-log2{
+    display: flex;
+    margin-left: 20px;
+    margin-top: 5px;
+}
